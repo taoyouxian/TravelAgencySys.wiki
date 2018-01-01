@@ -5,7 +5,10 @@ Welcome to the TravelAgencySys wiki!
   - 赵旺（zhaowanghappy@163.com）
 
 + Catalog information
-  - [Storage Manage](https://github.com/taoyouxian/tinydb/wiki/Storage-Manage)
+  - [BPEL Examples](https://github.com/taoyouxian/tinydb/wiki/Storage-Manage)
+  - [DB](https://github.com/taoyouxian/tinydb/wiki/Storage-Manage)
+  - [Source](https://github.com/taoyouxian/tinydb/wiki/Storage-Manage)
+  - [Report](https://github.com/taoyouxian/tinydb/wiki/Storage-Manage)
 
 Please refer to the user manual for additional information on how to use [TinyDB]:
 + Getting Started
