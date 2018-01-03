@@ -8,12 +8,7 @@ Welcome to the TravelAgencySys wiki!
 系统TravelAgencySys。
 详细的设计文档见实验报告。
 
-##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-...snip...    
-<a name="headers"/>
-## Headers
+
 
 ## AirlineService
 
