@@ -1,5 +1,5 @@
 Welcome to the TravelAgencySys wiki!
-+ Member information (Order By Name Letter)
++ Member information 
   - 陶友贤（taoyouxian@ruc.edu.cn）
   - 陈成（五百室，白天都在）
   - 赵旺（zhaowanghappy@163.com）
