@@ -8,6 +8,7 @@ Welcome to the TravelAgencySys wiki!
 系统TravelAgencySys。
 详细的设计文档见实验报告。
 
+[toc]
 
 ## AirlineService
 
